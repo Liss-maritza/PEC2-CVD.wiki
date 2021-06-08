@@ -30,7 +30,7 @@ El detalle de todos los ficheros del proyecto se describen a continuación:
 * El fichero CSV con los datos finales analizados: DATASETS/winequality-red.csv	
 * El fichero PEC2-CVD.ipynb contiene todo el trabajo realizado Jupyter Notebook de pytho.
 * El fichero pec2_cvd.py contiene el codigo puro en python del trabajo realizado.
-
+* El fichaero PEC2_CVD.html es el trabajo en python exportado en formato HTML.
 
 ***
 
