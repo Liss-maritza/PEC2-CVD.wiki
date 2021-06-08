@@ -6,7 +6,9 @@ Welcome to the PEC2-CVD wiki!
 
 ## Limpieza y análisis 
 
-# Trabajo realizado por: César Irnán Sillero y Lissette Muñoz Guillén
+## Trabajo realizado por: 
+
+## César Irnán Sillero y Lissette Muñoz Guillén
  
 ## Asignatura: Tipología y ciclo de vida de los datos.
  
@@ -19,10 +21,11 @@ Máster Universitario en Ciencia de Datos
 
 El código se ha desarrollado en Python, el mismo que se encuentra colgado en el siguiente repositorio de github:
 
-
  	https://github.com/Liss-maritza/PEC2-CVD/blob/main/PEC2-CVD.ipynb
 
-Los juegos de datos se encuentran colgados en el mismo repositorio de github con los siguientes nombres:
-### Fichero CSV con los datos originales: 	
-### El fichero CSV con los datos finales analizados:	
+El detalle de todos los ficheros del proyecto se describen a continuación:
 
+* Fichero CSV con los datos originales: DATASETS/winequality-red-clean.csv
+* El fichero CSV con los datos finales analizados: DATASETS/winequality-red.csv	
+* El fichero PEC2-CVD.ipynb contiene todo el trabajo realizado Jupyter Notebook de pytho.
+* El ficheropec2_cvd.py contiene el codigo puro en python del trabajo realizado.
