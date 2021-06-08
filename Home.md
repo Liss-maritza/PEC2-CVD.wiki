@@ -4,18 +4,19 @@ Welcome to the PEC2-CVD wiki!
 
 ## Práctica 2.
 
-## Limpieza y análisis 
+## Tema: Limpieza y análisis 
 
 ## Trabajo realizado por: 
 
-## César Irnán Sillero y Lissette Muñoz Guillén
+    César Irnán Sillero y Lissette Muñoz Guillén
  
 ## Asignatura: Tipología y ciclo de vida de los datos.
  
 ## Curso: Aula 3
   
-UOC
-Máster Universitario en Ciencia de Datos
+
+***
+
  
 # Código y juegos de datos
 
@@ -29,3 +30,8 @@ El detalle de todos los ficheros del proyecto se describen a continuación:
 * El fichero CSV con los datos finales analizados: DATASETS/winequality-red.csv	
 * El fichero PEC2-CVD.ipynb contiene todo el trabajo realizado Jupyter Notebook de pytho.
 * El ficheropec2_cvd.py contiene el codigo puro en python del trabajo realizado.
+
+***
+
+UOC
+Máster Universitario en Ciencia de Datos
