@@ -2,17 +2,17 @@ Welcome to the PEC2-CVD wiki!
 
 # Tipología y ciclo de vida de los datos
 
-## Práctica 2.
+> ## Práctica 2.
 
-## Tema: Limpieza y análisis 
+> ## Tema: Limpieza y análisis de datos.
 
-## Trabajo realizado por: 
+> ## Trabajo realizado por: 
 
-    César Irnán Sillero y Lissette Muñoz Guillén
+  > >  ###  César Irnán Sillero y Lissette Muñoz Guillén
  
-## Asignatura: Tipología y ciclo de vida de los datos.
+> ## Asignatura: Tipología y ciclo de vida de los datos.
  
-## Curso: Aula 3
+> ## Curso: Aula 3
   
 
 ***
